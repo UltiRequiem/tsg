@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1
+
+- Fix links and images on the PyPI project page.
+
 ## 0.2.0
 
 - **Fixed:** importing `tsg` started the game. It now only starts from the `tsg` command.
