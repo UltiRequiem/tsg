@@ -1,14 +1,9 @@
 # tsg
 
-[![CI](https://github.com/UltiRequiem/tsg/actions/workflows/ci.yaml/badge.svg)](https://github.com/UltiRequiem/tsg/actions/workflows/ci.yaml)
-[![PyPI](https://img.shields.io/pypi/v/tsg)](https://pypi.org/project/tsg/)
-[![Python](https://img.shields.io/pypi/pyversions/tsg)](https://pypi.org/project/tsg/)
-[![License](https://img.shields.io/github/license/UltiRequiem/tsg)](./license)
-
 A typing speed game for your desktop. Type the sentence, press Enter, get your time, accuracy and
 words per minute. Written with [pygame](https://www.pygame.org).
 
-![The game, mid-sentence](./docs/screenshot.jpg)
+![The game, mid-sentence](https://raw.githubusercontent.com/UltiRequiem/tsg/main/docs/screenshot.jpg)
 
 ## Install and play
 
@@ -39,7 +34,7 @@ Needs Python 3.10 to 3.13 (pygame has no Python 3.14 build yet) and a desktop se
 | Tab | skips to a new sentence at any time |
 | Esc | quits |
 
-![Results screen](./docs/results.jpg)
+![Results screen](https://raw.githubusercontent.com/UltiRequiem/tsg/main/docs/results.jpg)
 
 ### How it is scored
 
@@ -75,4 +70,4 @@ The game logic is in `tsg/core.py` (no pygame, easy to test) and the window is i
 
 ## License
 
-MIT, see [license](./license).
+MIT, see [license](https://github.com/UltiRequiem/tsg/blob/main/license).
